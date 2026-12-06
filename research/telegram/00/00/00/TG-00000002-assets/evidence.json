@@ -1,0 +1,289 @@
+{
+  "access_date": "2026-12-06",
+  "scope": "Public source review and independent teaching model; no Telegram runtime verification.",
+  "cve_records": [
+    {
+      "id": "CVE-2021-31315",
+      "published": "2021-05-18T19:45:09Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-blit-stack-buffer-overflow/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31317",
+      "published": "2021-05-18T19:44:46Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-vdasher-vdasher-type-confusion/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31318",
+      "published": "2021-05-18T19:44:37Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-lotcomplayeritem-lotcomplayeritem-type-confusion/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31319",
+      "published": "2021-05-18T19:44:26Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-lotgradient-populate-integer-overflow/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31320",
+      "published": "2021-05-18T19:44:14Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-vgradientcache-generategradientcolortable-heap-buffer-overflow/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31321",
+      "published": "2021-05-18T19:43:44Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-gray_split_cubic-stack-buffer-overflow/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31322",
+      "published": "2021-05-18T19:43:37Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-lotgradient-populate-heap-buffer-overflow/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2021-31323",
+      "published": "2021-05-18T19:43:27Z",
+      "affected": null,
+      "references": [
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/blog/2021/02/hunting-for-bugs-in-telegrams-animated-stickers-remote-attack-surface/"
+        },
+        {
+          "tags": [
+            "x_refsource_MISC"
+          ],
+          "url": "https://www.shielder.it/advisories/telegram-rlottie-lottieparserimpl-parsedashproperty-heap-buffer-overflow/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2026-111105",
+      "published": "2026-10-15T17:42:55.996Z",
+      "affected": [
+        {
+          "vendor": "Telegram",
+          "product": "Telegram",
+          "versions": [
+            {
+              "version": "6.6.2",
+              "status": "affected"
+            }
+          ],
+          "defaultStatus": "unknown"
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www.zerodayinitiative.com/advisories/ZDI-26-757/",
+          "name": "ZDI-26-757",
+          "tags": [
+            "x_research-advisory"
+          ]
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    },
+    {
+      "id": "CVE-2024-7014",
+      "published": "2024-07-23T09:55:42.837Z",
+      "affected": [
+        {
+          "defaultStatus": "unaffected",
+          "packageName": "org.telegram.messenger",
+          "platforms": [
+            "Android"
+          ],
+          "product": "Telegram for Android",
+          "vendor": "Android",
+          "versions": [
+            {
+              "lessThanOrEqual": "10.14.4",
+              "status": "affected",
+              "version": "0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "url": "https://www.welivesecurity.com/en/eset-research/cursed-tapes-exploiting-evilvideo-vulnerability-telegram-android/"
+        }
+      ],
+      "source": "https://github.com/CVEProject/cvelistV5",
+      "note": "Selected metadata; impact summaries are in the report, not copied source text."
+    }
+  ],
+  "desktop": {
+    "release": "v7.5.1",
+    "published": "2026-12-04T14:58:44Z",
+    "sha": "ba156448df18114601c1ede75cfc7a654a553ed1",
+    "lib_lottie_sha": "4b1e7c89e79aaae3ffd010acbf93d40cb38b067f",
+    "cmake_observation": "external_tlottie"
+  },
+  "desktop_crash_fixes": [
+    {
+      "type": "Lottie crash fix",
+      "release": "v7.2.7",
+      "published": "2026-09-07T19:09:39Z"
+    },
+    {
+      "type": "Additional Lottie crash fixes",
+      "release": "v7.2.8",
+      "published": "2026-09-10T19:22:48Z"
+    }
+  ],
+  "ios": {
+    "removal_commit": "97bfb3024081d71a91fd1b120366362e761ed730",
+    "commit_date": "2026-10-28T19:23:41Z",
+    "release_13_2": "24638bc69bd083981b178dd1e7f921eebbf7fc46",
+    "release_13_5": "4334a025cfdfcbf10ed5d98d5f07914797e7c19f",
+    "compare_13_2": {
+      "behind_by": 0,
+      "status": "ahead",
+      "ahead_by": 890
+    },
+    "compare_13_5": {
+      "behind_by": 0,
+      "status": "ahead",
+      "ahead_by": 2301
+    },
+    "scope": "Source ancestry, not installed binaries; Watch target excluded"
+  },
+  "android": {
+    "sha": "7606ec2c479e52973bb7f6bee76ce30dfa925370",
+    "date": "2026-12-04T14:30:39Z",
+    "files": [
+      "TMessagesProj/build.gradle",
+      "TMessagesProj/jni/CMakeLists.txt"
+    ],
+    "observation": "tlottie paths and prebuilt Rust bundle",
+    "installed_apk_verified": false
+  },
+  "previous_report": {
+    "path": "research/telegram/00/00/00/00000001.md",
+    "sha256": "112787E6664F167CD931585F1BEA51D11E9AEFD8FB12218C886D8DD6E43DB6CE"
+  },
+  "limitations": [
+    "Video was found but not independently viewed.",
+    "Apple runtime page was available only as official search excerpt.",
+    "No on-device Telegram tests.",
+    "No complete current CVE-to-binary fix matrix.",
+    "Selected metadata, not a complete source archive."
+  ]
+}

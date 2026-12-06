@@ -1,0 +1,93 @@
+{
+  "model": "generic-media-policy-v1",
+  "python": "3.10.11",
+  "source_sha256": "9ad5c73f2644e1fcddcaa93d5c65f35b47ed363afefe6a60c84172af0965a327",
+  "scenarios": 7,
+  "checks_passed": 9,
+  "results": [
+    {
+      "scenario": "automatic_preview",
+      "user_actions": 0,
+      "events": [
+        "message_received",
+        "bytes_available",
+        "metadata_parsed",
+        "toy_decoder_called",
+        "animation"
+      ],
+      "decoder_calls": 1,
+      "frames": 2
+    },
+    {
+      "scenario": "autoplay_off_preview_remains",
+      "user_actions": 0,
+      "events": [
+        "message_received",
+        "bytes_available",
+        "metadata_parsed",
+        "toy_decoder_called",
+        "preview"
+      ],
+      "decoder_calls": 1,
+      "frames": 1
+    },
+    {
+      "scenario": "download_off_cold_cache",
+      "user_actions": 0,
+      "events": [
+        "message_received",
+        "waiting_for_bytes"
+      ],
+      "decoder_calls": 0,
+      "frames": 0
+    },
+    {
+      "scenario": "download_off_warm_cache",
+      "user_actions": 0,
+      "events": [
+        "message_received",
+        "bytes_available",
+        "metadata_parsed",
+        "toy_decoder_called",
+        "preview"
+      ],
+      "decoder_calls": 1,
+      "frames": 1
+    },
+    {
+      "scenario": "gate_before_parsing",
+      "user_actions": 0,
+      "events": [
+        "message_received",
+        "bytes_available",
+        "waiting_for_activation"
+      ],
+      "decoder_calls": 0,
+      "frames": 0
+    },
+    {
+      "scenario": "budget_rejected_before_decoder",
+      "user_actions": 0,
+      "events": [
+        "message_received",
+        "bytes_available",
+        "metadata_parsed",
+        "policy_rejected"
+      ],
+      "decoder_calls": 0,
+      "frames": 0
+    },
+    {
+      "scenario": "controlled_worker_exception",
+      "user_actions": 0,
+      "events": [
+        "worker_exited",
+        "parent_continues"
+      ],
+      "decoder_calls": null,
+      "frames": null,
+      "worker_returncode": 3
+    }
+  ],
+  "scope": "policy model only; not Telegram, not an exploit, not an OS sandbox"
+}
